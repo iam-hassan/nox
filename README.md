@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@wntrblm](https://github.com/wntrblm) in [wntrblm/nox](https://github.com/wntrblm/nox).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
+
+---
+
 <p align="center">
 <img src="https://github.com/wntrblm/nox/raw/main/docs/_static/alice.png" alt="logo" width=50%>
 </p>
